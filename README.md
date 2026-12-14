@@ -149,7 +149,7 @@ Because the engine footprint is compact, evaluation binaries are delivered indiv
 
 ### How to Request an Evaluation Package
 
-Send an email to **`contact@corescalar.com`** with:
+Send an email to **`k.jung@corescalar.com`** with:
 1. **Product Tier:** `CoreScalar Pro (183.2 KB)` / `CoreScalar L1-Lite (50.6 KB)` / `Custom < 20 KB Inquiry`
 2. **Target Platform:** `Linux x86_64` / `Linux ARM64` / `Android NDK (ARM64)` / `ARM Cortex-M4/M33`
 3. **Target GNSS Chipset & Use Case:** (e.g., automotive ADAS, UAV/drone, smartphone, entry-level IoT tracker)
