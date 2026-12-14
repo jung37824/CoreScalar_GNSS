@@ -1,0 +1,140 @@
+{
+  "sdk_version": "1.4.7",
+  "tier": "CoreScalar L1-Lite",
+  "static_workspace_bytes": 51840,
+  "static_workspace_kb": 50.6,
+  "heap_alloc_bytes": 0,
+  "sram_budget_note": "Fits < 64 KB SRAM budget; custom < 20 KB standalone profile available on request.",
+  "urban_quad_constellation_stress": [
+    {
+      "scenario": "GPS 120s Urban",
+      "mode": "L1-Lite PPP",
+      "horiz_p50_cm": 48.8,
+      "horiz_p95_cm": 52.01,
+      "fault_peak_h_cm": 50.75,
+      "fix_rate_pct": null,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 43,
+      "latency_max_us": 217,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "GPS 120s Urban",
+      "mode": "L1-Lite RTK",
+      "horiz_p50_cm": 0.4,
+      "horiz_p95_cm": 0.84,
+      "fault_peak_h_cm": 3.88,
+      "fix_rate_pct": 86.7,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 33,
+      "latency_max_us": 348,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "4-GNSS Geodetic",
+      "mode": "L1-Lite PPP",
+      "horiz_p50_cm": 2.4,
+      "horiz_p95_cm": 6.17,
+      "fault_peak_h_cm": 6.64,
+      "fix_rate_pct": null,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 119,
+      "latency_max_us": 342,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "4-GNSS Geodetic",
+      "mode": "L1-Lite RTK",
+      "horiz_p50_cm": 0.23,
+      "horiz_p95_cm": 16.61,
+      "fault_peak_h_cm": 59.52,
+      "fix_rate_pct": 93.3,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 170,
+      "latency_max_us": 495,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "4-GNSS ($2-$4 Chip)",
+      "mode": "L1-Lite PPP",
+      "horiz_p50_cm": 4.55,
+      "horiz_p95_cm": 8.87,
+      "fault_peak_h_cm": 9.78,
+      "fix_rate_pct": null,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 92,
+      "latency_max_us": 335,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "4-GNSS ($2-$4 Chip)",
+      "mode": "L1-Lite Code-PPP",
+      "horiz_p50_cm": 22.78,
+      "horiz_p95_cm": 109.26,
+      "fault_peak_h_cm": 308.99,
+      "fix_rate_pct": null,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 82,
+      "latency_max_us": 445,
+      "static_sram_kb": 50.6
+    },
+    {
+      "scenario": "4-GNSS ($2-$4 Chip)",
+      "mode": "L1-Lite RTK",
+      "horiz_p50_cm": 0.37,
+      "horiz_p95_cm": 54.29,
+      "fault_peak_h_cm": 144.93,
+      "fix_rate_pct": 58.9,
+      "false_fix_gt_50cm": 0,
+      "latency_avg_us": 129,
+      "latency_max_us": 534,
+      "static_sram_kb": 50.6
+    }
+  ],
+  "reverse_ordered_28sat_nlos_stress": [
+    {
+      "config": "Full 28-Sat L1 (Unfiltered)",
+      "mode": "RTK",
+      "horiz_p50_cm": 0.31,
+      "horiz_p95_cm": 27.78,
+      "fix_rate_pct": 70.6,
+      "false_fix": 0,
+      "latency_avg_us": 825,
+      "latency_max_us": 1234,
+      "static_sram_kb": 183.2
+    },
+    {
+      "config": "L1-Lite 50.6 KB (Top-20 Selector)",
+      "mode": "RTK",
+      "horiz_p50_cm": 0.21,
+      "horiz_p95_cm": 10.48,
+      "fix_rate_pct": 94.4,
+      "false_fix": 0,
+      "latency_avg_us": 136,
+      "latency_max_us": 474,
+      "static_sram_kb": 50.6
+    },
+    {
+      "config": "Naive First-20 Truncation",
+      "mode": "RTK",
+      "horiz_p50_cm": 20.92,
+      "horiz_p95_cm": 42.82,
+      "fix_rate_pct": 0.0,
+      "false_fix": 0,
+      "latency_avg_us": 147,
+      "latency_max_us": 475,
+      "static_sram_kb": 50.6
+    },
+    {
+      "config": "L1-Lite 50.6 KB (Top-20 Selector)",
+      "mode": "PPP",
+      "horiz_p50_cm": 5.94,
+      "horiz_p95_cm": 6.91,
+      "fix_rate_pct": null,
+      "false_fix": 0,
+      "latency_avg_us": 100,
+      "latency_max_us": 343,
+      "static_sram_kb": 50.6
+    }
+  ]
+}
