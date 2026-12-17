@@ -2,6 +2,8 @@
 
 **Deterministic, Zero-Heap, Embedded-Ready Multi-GNSS Positioning Engine (WLS / PPP / RTK)**
 
+> **Evaluation & Commercial Inquiries:** **`k.jung@corescalar.com`** (Per-organization AES-256 encrypted evaluation packages & Custom < 20 KB builds)
+
 CoreScalar Nav is a pure C99 ABI high-precision GNSS positioning engine engineered for autonomous vehicles, drones, robotics, smartphone APs, and cost-sensitive MCU-based embedded devices. With zero dynamic memory allocation (`0 B` heap) and zero C++ runtime (`libstdc++`) dependency, it deterministically executes four relativistic corrections, a Joseph-form EKF, IGG-III outlier rejection, Partial Ambiguity Resolution (PAR), and a post-fit residual false-fix guard inside a single caller-supplied static workspace.
 
 > **Public Repository vs. Encrypted Evaluation Package:** This public repository provides **sanitized epoch-by-epoch benchmark JSON logs, 300 DPI verification charts, the public C99 ABI header (`include/cs_nav.h`), and GNSS data adapters**. Source code is never distributed, and prebuilt binaries are not hosted publicly. Upon enterprise or institutional inquiry, a **per-organization AES-256 encrypted evaluation package** (stripped single-tier/platform binary, unique serial number, SHA-256 checksum, and unlock guide) is issued individually.
@@ -233,6 +235,8 @@ sha256sum -c CoreScalar_Nav_*_ENCRYPTED.7z.sha256
 ## 7. License & Terms
 
 Evaluation binaries and headers are provided strictly for internal technical evaluation (PoC) under the assigned Serial Number. Redistribution, reverse engineering, decompilation, or commercial deployment without a commercial license agreement is prohibited.
+
+Contact: k.jung@corescalar.com (CoreScalar Inc.)
 
 ---
 
