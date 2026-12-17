@@ -10,6 +10,12 @@ CoreScalar Nav is a pure C99 ABI high-precision GNSS positioning engine engineer
 
 ---
 
+<p align="center">
+  <img src="docs/assets/demo_dual_tier_v1471_terminal.gif" alt="CoreScalar Nav v1.4.7.1 Pro vs L1-Lite Real-Time Terminal Demo" width="960" />
+</p>
+
+
+
 ## 1. Product Lineup: Pro / L1-Lite (50.6 KB) / Custom < 20 KB
 
 Built from a unified core architecture with dual-frequency computation paths physically excluded at compile time for single-frequency builds, CoreScalar Nav spans high-precision multi-frequency SoCs down to ultra-constrained MCUs.
