@@ -54,8 +54,9 @@ typedef enum cs_nav_status {
 
 typedef enum cs_nav_mode {
     CS_NAV_MODE_WLS_ONLY   = 0,  /* Single-epoch relativistic WLS */
-    CS_NAV_MODE_GROUND_PPP = 1,  /* Dual-freq IF PPP EKF (9 + m states) */
-    CS_NAV_MODE_GROUND_RTK = 2   /* Short-baseline DD RTK EKF + LAMBDA */
+    CS_NAV_MODE_GROUND_PPP = 1,  /* Dual-freq IF PPP EKF (13 + m states) */
+    CS_NAV_MODE_GROUND_RTK = 2,  /* Short-baseline DD RTK EKF + LAMBDA */
+    CS_NAV_MODE_HYBRID     = 3   /* Pro-only: Seamless RTK <-> PPP auto-handoff */
 } cs_nav_mode_t;
 
 typedef enum cs_nav_rel_mode {
