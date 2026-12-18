@@ -268,6 +268,20 @@ Evaluation binaries and headers are provided strictly for internal technical eva
 
 ---
 
+## 8. Version History & Release Notes
+
+### v1.4.8 (Latest) — Seamless Base-Free Auto-Fallback Edition
+* **Autonomous Mode Switching (`RTK → Precise PPP → Standalone BRDC`)**: Automatically transitions from centimeter-level RTK (`1–2 cm`) to Base-Free Precise PPP (`40–50 cm` via SP3/CLK/OSB) when base-station corrections drop, and seamlessly falls back to zero-infrastructure Standalone BRDC (`1–2 m`) during complete network outages.
+* **Uninterrupted Urban & Dead-Zone Availability**: Eliminates positioning blackouts across dense urban canyons, remote off-road environments, and contested/denied communication zones while preserving deterministic zero-heap execution.
+
+### v1.4.7.1 — Dual-Tier Architecture (`Lite` & `Pro`) & 6-Track Real-World Validation
+* **Dual-Tier Product Lineup**: Introduced **Lite (`88.1 KB`)** for cost-sensitive high-volume MCUs (connected mobility, urban robotics, RTK/SBAS) and **Pro (`183 KB`)** for standalone/base-free operations.
+* **Full 6-Track `PPC-Dataset` Benchmark**: Validated head-to-head against RTKLIB `demo5 b34` across all 6 real-world Tokyo and Nagoya driving tracks (`11,720 epochs`), achieving up to **67.2% RTK Fix rate** (`1.5–2.2 cm` P50 in Tokyo) and **99.6% Base-Free PPP availability** (`0.43–0.64 m` P50 in Tokyo).
+
+
+
+---
+
 [^1]: **Engine Version Alignment:** The real-world PPC-Dataset logs and charts in this repository were captured using the CoreScalar Pro core (`CoreScalar_Nav_v1.4.6`, `187,072 B` static workspace, `0 B` dynamic heap). v1.4.8 preserves the exact same Pro RTK/PPP positioning core and v1.4.7.1 L1-Lite tuning (`0` regression across all 9 C++ audit suites) while adding Pro-exclusive `CS_NAV_MODE_HYBRID` seamless RTK ↔ PPP auto-handoff.
 [^2]: **False Fix Threshold (`>50 cm`) & Nagoya Fixed Offset:** Safety-critical false fixes are evaluated at `>50 cm` horizontal error, where CoreScalar recorded **0 false fixes across all 11,732 epochs** (vs. **89** for RTKLIB). In Tokyo (`run1–3`), CoreScalar fixed-solution horizontal P50 is `0.85–1.16 cm` (P95 `2.55–5.18 cm`). In Nagoya (`run1–3`), fixed solutions exhibit a `9.88–15.69 cm` P50 floor (also seen in RTKLIB `nagoya/run1` at `10.92 cm` P50) due to the dataset's base-station/antenna reference offset rather than integer-ambiguity divergence; hence `false_fix_gt10cm` in Nagoya reflects that offset while `false_fix_gt50cm` remains `0` on every track.
 [^3]: **PPP Continuity vs. Tail Spikes:** Because CoreScalar PPP maintains near-continuous positioning (`98.2–100.0%` availability vs. RTKLIB's `71.1–94.4%`), it continues outputting estimates through deep urban-canyon outage/multipath windows where RTKLIB drops epochs; as a result, individual high-multipath tracks (e.g., `tokyo/run3`) can show higher PPP RMS despite significantly better median accuracy (`1.14 m` vs. `2.28 m` P50) and continuity.
