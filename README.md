@@ -275,7 +275,7 @@ Evaluation binaries and headers are provided strictly for internal technical eva
 * **Uninterrupted Urban & Dead-Zone Availability**: Eliminates positioning blackouts across dense urban canyons, remote off-road environments, and contested/denied communication zones while preserving deterministic zero-heap execution.
 
 ### v1.4.7.1 — Dual-Tier Architecture (`Lite` & `Pro`) & 6-Track Real-World Validation
-* **Dual-Tier Product Lineup**: Introduced **Lite (`88.1 KB`)** for cost-sensitive high-volume MCUs (connected mobility, urban robotics, RTK/SBAS) and **Pro (`183 KB`)** for standalone/base-free operations.
+* **Dual-Tier Product Lineup**: Introduced **Lite (`50.6 KB`)** for cost-sensitive high-volume MCUs (connected mobility, urban robotics, RTK/SBAS) and **Pro (`183 KB`)** for standalone/base-free operations.
 * **Full 6-Track `PPC-Dataset` Benchmark**: Validated head-to-head against RTKLIB `demo5 b34` across all 6 real-world Tokyo and Nagoya driving tracks (`11,720 epochs`), achieving up to **67.2% RTK Fix rate** (`1.5–2.2 cm` P50 in Tokyo) and **99.6% Base-Free PPP availability** (`0.43–0.64 m` P50 in Tokyo).
 
 
